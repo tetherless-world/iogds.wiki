@@ -64,5 +64,16 @@ $ git push
 
 Appears at [data/source/data-gouv-fr/catalog/access.ttl](https://github.com/tetherless-world/iogds/blob/master/data/source/data-gouv-fr/catalog/access.ttl)
 
+Situate the dataset-specific source code to prepare (i.e. scrape) the HTML listing into CSV:
+
+```
+$ mkdir src
+$ curl https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gouv-fr/catalog/version/2011-Dec-17/manual/src/data_gouv_fr.java > src/HTML2CSV.java
+$ git add -f src/HTML2CSV.java
+$ git commit -m 'source code to scrape data-gouv-fr'
+$ git push
+```
+
+Appears at [data/source/data-gouv-fr/catalog/src/HTML2CSV.java](https://github.com/tetherless-world/iogds/blob/master/data/source/data-gouv-fr/catalog/src/HTML2CSV.java)
 
 ### What is next
