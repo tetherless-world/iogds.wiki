@@ -76,4 +76,9 @@ $ git push
 
 Appears at [data/source/data-gouv-fr/catalog/src/HTML2CSV.java](https://github.com/tetherless-world/iogds/blob/master/data/source/data-gouv-fr/catalog/src/HTML2CSV.java)
 
+TODO: Get HTML2CSV to accept file path for HTML file to parse, write to given file path name.
+
+TODO: Create preparation trigger to encapsulate java invocation.
+
+TODO: commit all to GitHub and have iogds user trigger on all of it to retrieve, prepare, convert, and publish automatically.
 ### What is next
