@@ -15,7 +15,8 @@ Port 2254 [on aquarius](http://tw.rpi.edu/web/inside/machine/aquarius#iogds)
 #### Prizms install command
 
 ```
-$cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
+$ sudo apt-get install curl
+$ cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
 ```
 
 ### What is next
