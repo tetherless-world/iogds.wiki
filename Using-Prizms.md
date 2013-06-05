@@ -10,7 +10,6 @@ How to recreate IOGDS application using Prizms.
 
 #### The VM
 
-Port 2254 on aquarius
+Port 2254 [on aquarius](http://tw.rpi.edu/web/inside/machine/aquarius#iogds)
 
 ### What is next
-
