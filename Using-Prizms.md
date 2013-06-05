@@ -21,7 +21,9 @@ $ opt/prizms/bin/install.sh --help
 $ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf@gmail.com --proj-user iogds --repos git@github.com:tetherless-world/iogds.git --upstream-ckan --our-base-uri http://iogds.tw.rpi.edu --our-source-id iogds --our-datahub-id iogds
 ```
 
+A second developing user runs:
 ```
+$ cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
 $ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/NidhiRastogi --proj-user iogds --repos git@github.com:tetherless-world/iogds.git --upstream-ckan --our-base-uri http://iogds.tw.rpi.edu --our-source-id iogds --our-datahub-id iogds
 ```
 
