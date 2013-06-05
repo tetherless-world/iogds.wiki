@@ -27,6 +27,8 @@ $ cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/ba
 $ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/NidhiRastogi --proj-user iogds --repos git@github.com:tetherless-world/iogds.git --upstream-ckan --our-base-uri http://iogds.tw.rpi.edu --our-source-id iogds --our-datahub-id iogds
 ```
 
+The site appears at http://iogds.tw.rpi.edu
+
 #### Setting up the datasets
 
 https://github.com/tetherless-world/iogds/tree/master/data/source
