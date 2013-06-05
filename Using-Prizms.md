@@ -31,10 +31,38 @@ The site appears at http://iogds.tw.rpi.edu
 
 #### Setting up the datasets
 
-https://github.com/tetherless-world/iogds/tree/master/data/source
+The data root is version controlled at https://github.com/tetherless-world/iogds/tree/master/data/source
 
-http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/procedure_crawling_converting
+The notes for how it was done before are at http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/procedure_crawling_converting
 
-https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
+We'd like to use/develop the conventions for automatic dataset production that are described at https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
+
+
+Name/situate the dataset into the conversion root by choosing the source and dataset identifiers:
+
+```
+$ mkdir source/data-gouv-fr/catalog; cd source/data-gouv-fr/catalog
+```
+
+Note down the access metadata (i.e., the URL to obtain the data):
+
+```
+$ cr-dcat-retrieval-url.sh <html-file-to-scrape-url>
+$ cat access.ttl
+...
+   dcat:downloadURL <html-file-to-scrape-url>;
+...
+```
+
+Commit that to GitHub (since it's worthwhile on its own):
+
+```
+$ git add -f access.ttl
+$ git commit -m 'added access metadata for data-gouv-fr'
+$ git push
+```
+
+Appears at 
+
 
 ### What is next
