@@ -30,5 +30,6 @@ $ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/NidhiRastogi --proj
 #### Setting up the datasets
 
 https://github.com/tetherless-world/iogds/tree/master/data/source
+http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/procedure_crawling_converting
 
 ### What is next
