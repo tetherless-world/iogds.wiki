@@ -62,7 +62,7 @@ $ git commit -m 'added access metadata for data-gouv-fr'
 $ git push
 ```
 
-Appears at 
+Appears at [data/source/data-gouv-fr/catalog/access.ttl](https://github.com/tetherless-world/iogds/blob/master/data/source/data-gouv-fr/catalog/access.ttl)
 
 
 ### What is next
