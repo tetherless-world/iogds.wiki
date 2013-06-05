@@ -35,4 +35,6 @@ https://github.com/tetherless-world/iogds/tree/master/data/source
 
 http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/procedure_crawling_converting
 
+https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
+
 ### What is next
