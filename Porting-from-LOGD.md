@@ -5,3 +5,5 @@ This page describes how this GitHub ports the metadata from the [LOGD SVN](https
 ```
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/
 ```
+
+Produces 13+ GB directory.
