@@ -4,3 +4,9 @@
 ```
 html = scraperwiki.scrape('http://www.setgame.com/puzzle/set.htm')
 ```
+
+Then we can point to the CSV access URL for the scraped data.
+
+```
+cr-dcat-retrieval-url.sh 'https://api.scraperwiki.com/api/1.0/datastore/sqlite?format=csv&name=set-game&query=select+*+from+`swdata`&apikey='
+```
