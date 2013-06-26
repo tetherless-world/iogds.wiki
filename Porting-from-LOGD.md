@@ -26,3 +26,7 @@ catalog-opendata-in-th/catalog/version/2012-Jun-05/manual/catalog.opendata.in.th
 ```
 
 The path `abertos-xunta-es/catalog/version/2012-Apr-06/manual/abertos.xunta.es.csv` maps to the URL https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/abertos-xunta-es/catalog/version/2012-Apr-06/manual/abertos.xunta.es.csv.
+
+```
+ls */catalog/version/*/manual/*csv | awk '{print "https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/"$0}'
+```
