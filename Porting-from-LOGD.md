@@ -1,0 +1,5 @@
+IOGDS was part of the LOGD project, which used an early version of Prizms.
+
+This page describes how this GitHub ports the metadata from the LOGD SVN into this Prizms-aware GitHub repo.
+
+LOGD SVN: https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/
