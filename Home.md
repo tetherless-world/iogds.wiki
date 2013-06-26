@@ -7,3 +7,7 @@ This site:
 
 * [[Using Prizms]]
 * [[Porting from LOGD]]
+
+Others:
+
+* [notes about scraperwiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/scraperwiki)
