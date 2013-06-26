@@ -30,3 +30,5 @@ The path `abertos-xunta-es/catalog/version/2012-Apr-06/manual/abertos.xunta.es.c
 ```
 ls */catalog/version/*/manual/*csv | awk '{print "https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/"$0}'
 ```
+
+We also need the eparams.
