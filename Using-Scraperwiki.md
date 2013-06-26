@@ -1,0 +1,1 @@
+http://www.data.gouv.fr/content/search?SearchText=%23all&Type=data
