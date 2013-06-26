@@ -6,7 +6,7 @@ This page describes how this GitHub ports the metadata from the [LOGD SVN](https
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/
 ```
 
-Produces 13+ GB directory.
+Produces a 60 GB directory.
 
 For a first cut, we'll assume the datasets named `catalog` provide most of the IOGDS data.
 
