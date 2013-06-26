@@ -34,3 +34,5 @@ ls */catalog/version/*/manual/*csv | awk '{print "https://scm.escience.rpi.edu/s
 We also need the eparams.
 
 [Automated creation of a new Versioned Dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset)
+
+Implemented with [port-from-logds.sh](https://github.com/tetherless-world/iogds/blob/master/bin/port-from-logds.sh)
