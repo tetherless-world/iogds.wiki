@@ -46,7 +46,7 @@ An example description of a publication:
    ov:csvRow "2"^^xsd:integer .
 ```
 
-Guided by the software description above, we can query for the access URLs with the SPARQL query (submitted to http://iogds.tw.rpi.edu/sparql):
+Guided by the software description above, we can query for the access URLs with the SPARQL query ([submitted](http://iogds.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+doap%3A+%3Chttp%3A%2F%2Fusefulinc.com%2Fns%2Fdoap%23%3E%0D%0Aselect+distinct+*%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fiogds.tw.rpi.edu%2Fsource%2Fdarpa-mil%2Fdataset%2Fopen-catalog%2Fversion%2F2014-Feb-04%3E+%7B+%0D%0A++++%3Fsoftware+a+doap%3ASoftware%3B%0D%0A+++++++doap%3Arepository+%5B+doap%3Alocation+%3Fclone_me+%5D+.%0D%0A++%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) to http://iogds.tw.rpi.edu/sparql):
 
 ```
 prefix doap: <http://usefulinc.com/ns/doap#>
