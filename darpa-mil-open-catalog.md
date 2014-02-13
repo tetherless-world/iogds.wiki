@@ -29,11 +29,6 @@ An example description of the Bokeh software tool:
 <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/software/6/stats>
    a dcat:Dataset ;
    foaf:homepage <http://www.darpa.mil/OpenCatalog/stats/bokeh/index.html> .
-
-<http://www.darpa.mil/OpenCatalog/stats/bokeh/index.html>
-   prov:wasDerivedFrom
-      <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/software/6/stats> ;
-   a dcat:Dataset .
 ```
 
 An example description of a publication:
