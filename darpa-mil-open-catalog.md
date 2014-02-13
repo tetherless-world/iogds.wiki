@@ -1,0 +1,2 @@
+http://www.darpa.mil/OpenCatalog/index.html
+* DARPA provides [repository statistics](http://www.darpa.mil/OpenCatalog/stats/bokeh/authors.html) that is similar to what [GitHub provides](https://github.com/ContinuumIO/bokeh/graphs/contributors).
