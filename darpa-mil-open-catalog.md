@@ -7,6 +7,14 @@ To help stitch all of these sources together, we represent the software and publ
 An example description of the Bokeh software tool:
 
 ```
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix void:    <http://rdfs.org/ns/void#>.
+@prefix doap:    <http://usefulinc.com/ns/doap#>.
+@prefix prov:    <http://www.w3.org/ns/prov#>.
+@prefix ov:      <http://open.vocab.org/terms/>.
+@prefix foaf:    <http://xmlns.com/foaf/0.1/>.
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#>.
+
 <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/software/6>   
    dcterms:isReferencedBy <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> ;
    void:inDataset <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> ;
