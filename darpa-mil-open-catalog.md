@@ -4,6 +4,8 @@ Interestingly, DARPA provides [repository statistics](http://www.darpa.mil/OpenC
 
 To help stitch all of these sources together, we represent the software and publication tables at http://www.darpa.mil/OpenCatalog/index.html using RDF [in this dataset](http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04), which is loaded into [a named graph](http://iogds.tw.rpi.edu/graph/http/iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04).
 
+An example description of the Bokeh software tool:
+
 ```
 <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/software/6>   
    dcterms:isReferencedBy <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> ;
@@ -32,4 +34,19 @@ To help stitch all of these sources together, we represent the software and publ
    prov:wasDerivedFrom
       <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/software/6/stats> ;
    a dcat:Dataset .
+```
+
+An example description of a publication:
+
+```
+<http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04/publication/2> 
+   dcterms:isReferencedBy <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> ;
+   void:inDataset <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> ;
+   a <http://www.aktors.org/ontology/portal#Publication> ;
+   dcterms:creator <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/agent/Boeing_Pitt> ;
+   dcterms:title "An Empirical Comparison of Bayesian Network Parameter" ;
+   rdfs:seeAlso <http://d-scholarship.pitt.edu/19109/> ;
+   ov:subjectDiscriminator open-catalog:pubs ;
+   dcterms:isReferencedBy open-catalog:pubs ;
+   ov:csvRow "2"^^xsd:integer .
 ```
