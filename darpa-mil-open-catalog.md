@@ -1,5 +1,5 @@
 http://www.darpa.mil/OpenCatalog/index.html lists software and projects that DARPA funded.
 
-* DARPA provides [repository statistics](http://www.darpa.mil/OpenCatalog/stats/bokeh/authors.html) that is similar to what [GitHub provides](https://github.com/ContinuumIO/bokeh/graphs/contributors).
+Interestingly, DARPA provides [repository statistics](http://www.darpa.mil/OpenCatalog/stats/bokeh/authors.html) that is similar to what [GitHub provides](https://github.com/ContinuumIO/bokeh/graphs/contributors). So, how do these two views compare?
 
 The software and publication tables at http://www.darpa.mil/OpenCatalog/index.html are available in [this RDF dataset](http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04), which is loaded into [a named graph](http://iogds.tw.rpi.edu/graph/http/iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04).
