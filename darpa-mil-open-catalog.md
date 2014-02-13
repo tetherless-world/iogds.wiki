@@ -1,4 +1,4 @@
-http://www.darpa.mil/OpenCatalog/index.html lists software and projects that it funded.
+http://www.darpa.mil/OpenCatalog/index.html lists software and projects that DARPA funded.
 
 * DARPA provides [repository statistics](http://www.darpa.mil/OpenCatalog/stats/bokeh/authors.html) that is similar to what [GitHub provides](https://github.com/ContinuumIO/bokeh/graphs/contributors).
 
