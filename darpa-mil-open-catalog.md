@@ -45,3 +45,16 @@ An example description of a publication:
    dcterms:isReferencedBy open-catalog:pubs ;
    ov:csvRow "2"^^xsd:integer .
 ```
+
+Guided by the software description above, we can query for the access URLs with the SPARQL query (submitted to http://iogds.tw.rpi.edu/sparql):
+
+```
+prefix doap: <http://usefulinc.com/ns/doap#>
+select distinct *
+where {
+  graph <http://iogds.tw.rpi.edu/source/darpa-mil/dataset/open-catalog/version/2014-Feb-04> { 
+    ?software a doap:Software;
+       doap:repository [ doap:location ?clone_me ] .
+  }
+}
+```
