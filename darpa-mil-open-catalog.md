@@ -66,3 +66,7 @@ where {
   }
 }
 ```
+
+### What is next
+
+* Site accepts user name and gives overview of their behavior: http://osrc.dfm.io/timrdf
