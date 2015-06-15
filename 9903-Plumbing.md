@@ -1,1 +1,1 @@
-https://logd.tw.rpi.edu/node/9903
+https://logd.tw.rpi.edu/node/9903 has an S2S browser https://logd.tw.rpi.edu/s2s/ui/index.html
